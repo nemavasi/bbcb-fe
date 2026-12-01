@@ -4,3 +4,6 @@ It uses https://github.com/nemavasi/bbcb-fe-compiler.
 
 Subsystems examples: https://github.com/nemavasi/bbcb-fe-ex
 
+<p align="center">
+  <img src="screenshot01.png" alt="funny" width="400">
+</p>
