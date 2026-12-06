@@ -7,3 +7,6 @@ Subsystems examples: https://github.com/nemavasi/bbcb-fe-ex
 <p align="center">
   <img src="screenshot001.png" alt="funny" width="800">
 </p>
+<p align="center">
+  <img src="screenshot002.png" alt="funny" width="800">
+</p>
